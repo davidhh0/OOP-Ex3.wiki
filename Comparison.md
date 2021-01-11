@@ -4,7 +4,7 @@ This page compares times elapsed between:
  - Python NetworkX library
  - Java Directed Weighted Graph
 
-(For the repo of the Java Graph [click here](https://github.com/davidhh0/OOP---ex2)
+(For the repo of the Java Graph [click here](https://github.com/davidhh0/OOP---ex2) )
 
 #### How the comparison performed?
 For each of the following algorithm:
