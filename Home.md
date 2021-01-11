@@ -1,3 +1,3 @@
 ## Welcome to the Wiki
 
-hi [Link Text](DiGraph class)
+hi [Link Text](wiki/DiGraph class)
